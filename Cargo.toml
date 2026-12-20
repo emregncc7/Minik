@@ -1,0 +1,14 @@
+[package]
+name = "Minik"
+version = "1.3.0"
+license = "MIT"
+edition = "2021"
+publish = false
+
+[profile.release]
+panic = "abort"
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+debug = false

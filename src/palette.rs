@@ -1,0 +1,1 @@
+pub const PETS: [u32; 3] = [0xA8E6CF, 0xFFD3B6, 0xD5C6F0];
